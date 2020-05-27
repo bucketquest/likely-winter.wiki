@@ -1,0 +1,1 @@
+NPC that is mid level bureaucrat that writes things down and really doesn't care. Has a family but keeps work life and family life separate.  
