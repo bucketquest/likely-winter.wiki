@@ -2,7 +2,8 @@
 
 ## Phantom
 Phantoms are beings from between the mortal and astral planes, who have died a gruesome death.
-![Human Phantom](https://i.pinimg.com/236x/2f/4f/fe/2f4ffe5459ac31d39170f23b64031841.jpg)# 
+![Human Phantom](https://i.pinimg.com/236x/2f/4f/fe/2f4ffe5459ac31d39170f23b64031841.jpg)
+ 
 ### **Nature:**
 It is common for phantoms who are of a good nature to possess the bodies of animals, and are often believed to be animal spirits by those who are assisted by them. 
 Malevolent phantoms, on the other hand, are more likely to appear in their ghostly visage, or possess a corpse. They have been known to terrorize towns, or play games with the living. 
