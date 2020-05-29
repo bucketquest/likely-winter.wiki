@@ -2,6 +2,7 @@
 
 ## Phantom
 Phantoms are beings from between the mortal and astral planes, who have died a gruesome death.
+
 ![Human Phantom](https://i.pinimg.com/236x/2f/4f/fe/2f4ffe5459ac31d39170f23b64031841.jpg)
  
 ### **Nature:**
