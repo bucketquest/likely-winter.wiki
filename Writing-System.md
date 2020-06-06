@@ -1,0 +1,5 @@
+Knot
+Cuneiform
+Hieroglyphs
+Emergent glyphs
+Alphabet
